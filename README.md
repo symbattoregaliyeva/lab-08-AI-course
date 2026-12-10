@@ -5,8 +5,11 @@ checkpoint so a new run can continue from the same day. All commands use Python 
 
 ## Install
 
+Copy the HTTPS URL from **Code** on this repository's GitHub page and substitute it for
+`REPOSITORY_URL` below.
+
 ```bash
-git clone https://github.com/symbattoregaliyeva/lab-08-AI-course.git
+git clone REPOSITORY_URL lab-08-AI-course
 cd lab-08-AI-course
 ```
 
